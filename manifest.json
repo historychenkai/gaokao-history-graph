@@ -1,0 +1,18 @@
+{
+  "name": "高考历史考点图谱与真题检索看板（2020—2026）",
+  "short_name": "高考历史图谱",
+  "description": "覆盖 2020—2026 年 2,417 道高考历史真题，支持考点层级热力图与全库离线检索。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
