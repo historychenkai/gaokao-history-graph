@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gaokao-history-v1';
+const CACHE_NAME = 'gaokao-history-v2';
 const ASSETS = [
   './',
   './index.html',
